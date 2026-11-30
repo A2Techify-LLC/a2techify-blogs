@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Cloudflare Search for Agents</title>
+  <desc id="desc">A branded A2Techify social card showing an agent discovering a site search endpoint and receiving Markdown results.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="72" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1110" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="150" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="58" font-weight="700">Search for Agents</text>
+    <text x="0" y="220" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="58" font-weight="700">needs an API review</text>
+    <text x="0" y="290" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="28">Discover. Retrieve Markdown. Keep control.</text>
+    <g transform="translate(0 350)">
+      <rect width="166" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="83" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">AGENT SEARCH</text>
+      <rect x="184" width="180" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="274" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">CLOUDFLARE</text>
+    </g>
+  </g>
+  <g transform="translate(790 110)">
+    <rect width="330" height="390" rx="28" fill="#0d2235" stroke="#315b78" stroke-width="3"/>
+    <circle cx="52" cy="52" r="20" fill="#39d6c8" opacity=".9"/>
+    <path d="M43 52h18M52 43v18" stroke="#07111f" stroke-width="4" stroke-linecap="round"/>
+    <text x="86" y="60" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">site.example</text>
+    <rect x="30" y="96" width="270" height="58" rx="12" fill="#132e45" stroke="#4d8dff" stroke-width="2"/>
+    <text x="48" y="132" fill="#a9caff" font-family="DejaVu Sans Mono, monospace" font-size="17">/.well-known/search</text>
+    <path d="M165 174v48" stroke="#80a9c1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M153 211l12 12 12-12" fill="none" stroke="#80a9c1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="30" y="238" width="270" height="116" rx="14" fill="#102b40" stroke="#39d6c8" stroke-width="3"/>
+    <text x="52" y="272" fill="#9ff4e9" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700"># Search results</text>
+    <rect x="52" y="292" width="194" height="7" rx="3" fill="#688da4"/>
+    <rect x="52" y="311" width="220" height="7" rx="3" fill="#688da4"/>
+    <rect x="52" y="330" width="146" height="7" rx="3" fill="#688da4"/>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
