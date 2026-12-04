@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Qdrant 1.20.3 security and replication upgrade</title>
+  <desc id="desc">A branded A2Techify social card showing protected vector database replicas connected through a verified data path.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="82" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1110" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="56" font-weight="700">Qdrant 1.20.3</text>
+    <text x="0" y="214" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="56" font-weight="700">is not a routine patch</text>
+    <text x="0" y="284" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">Security, snapshots, and replica integrity</text>
+    <g transform="translate(0 350)">
+      <rect width="150" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="75" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">SECURITY</text>
+      <rect x="168" width="196" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="266" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">VECTOR DATABASE</text>
+    </g>
+  </g>
+  <g transform="translate(795 116)">
+    <path d="M56 100h208M56 205h208" stroke="#315b78" stroke-width="6" stroke-dasharray="12 12"/>
+    <g fill="#0d2235" stroke="#4d8dff" stroke-width="3">
+      <ellipse cx="160" cy="45" rx="118" ry="34"/>
+      <path d="M42 45v72c0 19 53 34 118 34s118-15 118-34V45"/>
+      <ellipse cx="160" cy="117" rx="118" ry="34"/>
+      <path d="M42 117v72c0 19 53 34 118 34s118-15 118-34v-72"/>
+      <ellipse cx="160" cy="189" rx="118" ry="34"/>
+    </g>
+    <g transform="translate(114 225)">
+      <path d="M46 0c29 0 46 18 46 43v30c0 34-20 62-46 73C20 135 0 107 0 73V43C0 18 17 0 46 0Z" fill="#12374a" stroke="#39d6c8" stroke-width="4"/>
+      <path d="m24 72 15 15 31-35" fill="none" stroke="#9ff4e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
