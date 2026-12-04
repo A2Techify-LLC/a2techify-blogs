@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Qdrant 1.20.3 Is a Security and Replication Upgrade, Not a Routine Patch"
-date: 2026-12-04 07:30:00 -0600
+date: 2026-12-04 04:06:00 -0600
 categories: [security, engineering]
 tags: [security, infrastructure]
 description: "Qdrant 1.20.3 closes unauthenticated denial-of-service paths, restores TLS verification for snapshot URLs, and fixes several replica consistency failures."
