@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Qwen4-35B-A3B local deployment reality</title>
+  <desc id="desc">A branded A2Techify social card contrasting three billion active parameters with a thirty-seven gigabyte local model package.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="82" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1110" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="54" font-weight="700">Qwen4-35B-A3B</text>
+    <text x="0" y="211" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="48" font-weight="700">local deployment reality</text>
+    <text x="0" y="279" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">Sparse compute does not mean a tiny download</text>
+    <g transform="translate(0 350)">
+      <rect width="158" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="79" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">LOCAL AI</text>
+      <rect x="176" width="146" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="249" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">OLLAMA</text>
+    </g>
+  </g>
+  <g transform="translate(802 126)">
+    <rect x="0" y="0" width="310" height="328" rx="34" fill="#0d2235" stroke="#315b78" stroke-width="3"/>
+    <text x="155" y="70" text-anchor="middle" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" letter-spacing="2">ACTIVE PER TOKEN</text>
+    <text x="155" y="148" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="68" font-weight="700">3B</text>
+    <path d="M48 180h214" stroke="#315b78" stroke-width="2"/>
+    <text x="155" y="226" text-anchor="middle" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" letter-spacing="2">Q4 PACKAGE</text>
+    <text x="155" y="299" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="61" font-weight="700">~37 GB</text>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
