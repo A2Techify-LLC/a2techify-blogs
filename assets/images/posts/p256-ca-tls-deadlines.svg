@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">P-256 CA deadlines for public TLS chains</title>
+  <desc id="desc">A branded A2Techify social card showing a TLS certificate chain moving from P-256 toward a safer migration path before the 2027 browser deadlines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="70" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1090" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">P-256 CA deadlines</text>
+    <text x="0" y="210" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">arrive in early 2027</text>
+    <text x="0" y="280" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">Audit the chain, owner, and client path now.</text>
+    <g transform="translate(0 350)">
+      <rect width="150" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="75" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">SECURITY</text>
+      <rect x="168" width="196" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="266" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">TLS OPERATIONS</text>
+    </g>
+  </g>
+  <g transform="translate(825 112)">
+    <rect x="0" y="0" width="280" height="346" rx="24" fill="#0d2235" stroke="#315b78" stroke-width="3"/>
+    <path d="M140 54v45M140 154v38M140 247v40" stroke="#688da4" stroke-width="8" stroke-linecap="round"/>
+    <g transform="translate(54 88)">
+      <rect width="172" height="66" rx="14" fill="#172d41" stroke="#ff7c87" stroke-width="3"/>
+      <text x="86" y="27" text-anchor="middle" fill="#ffb0b8" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">PUBLIC CA</text>
+      <text x="86" y="51" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">P-256</text>
+    </g>
+    <g transform="translate(54 181)">
+      <rect width="172" height="66" rx="14" fill="#12374a" stroke="#39d6c8" stroke-width="3"/>
+      <text x="86" y="27" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">INTERIM PATH</text>
+      <text x="86" y="51" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">P-384</text>
+    </g>
+    <g transform="translate(54 274)">
+      <rect width="172" height="52" rx="14" fill="#142d4b" stroke="#4d8dff" stroke-width="3"/>
+      <text x="86" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">PQC NEXT</text>
+    </g>
+    <circle cx="140" cy="43" r="23" fill="#311e2a" stroke="#ff6b7a" stroke-width="3"/>
+    <path d="M140 29v16" stroke="#ffb0b8" stroke-width="5" stroke-linecap="round"/><circle cx="140" cy="54" r="3" fill="#ffb0b8"/>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
