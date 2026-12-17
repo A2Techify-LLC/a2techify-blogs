@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GitHub CLI Expiring Tokens: What Changes in 2.108"
-date: 2026-12-16 19:10:00 -0600
+date: 2026-12-16 07:30:00 -0600
 categories: [security, engineering]
 tags: [github, security, devtools]
 description: "GitHub CLI 2.108 makes short-lived, auto-refreshing OAuth credentials the default for new browser sign-ins. Here is how to migrate existing logins without breaking Git or automation."
