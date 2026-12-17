@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub CLI expiring tokens by default</title>
+  <desc id="desc">A branded A2Techify social card showing a short-lived GitHub CLI credential rotating behind a security shield.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="70" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1090" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">GitHub CLI tokens</text>
+    <text x="0" y="210" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">now expire by default</text>
+    <text x="0" y="280" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">Upgrade, reauthenticate, then test the helper chain.</text>
+    <g transform="translate(0 350)">
+      <rect width="150" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="75" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">SECURITY</text>
+      <rect x="168" width="154" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="245" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">GITHUB CLI</text>
+    </g>
+  </g>
+  <g transform="translate(842 135)">
+    <path d="M130 0c78 0 126 48 126 116v83c0 92-55 168-126 198C59 367 4 291 4 199v-83C4 48 52 0 130 0Z" fill="#0d2235" stroke="#39d6c8" stroke-width="5"/>
+    <rect x="55" y="105" width="150" height="72" rx="14" fill="#142d4b" stroke="#4d8dff" stroke-width="4"/>
+    <circle cx="87" cy="141" r="10" fill="#39d6c8"/>
+    <path d="M112 141h64" stroke="#a9caff" stroke-width="9" stroke-linecap="round"/>
+    <path d="M198 215a82 82 0 1 1-36-76" fill="none" stroke="#39d6c8" stroke-width="12" stroke-linecap="round"/>
+    <path d="m155 120 28 20-31 15" fill="none" stroke="#39d6c8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="251" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700">HOURS</text>
+    <text x="130" y="286" text-anchor="middle" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="18">AUTO-REFRESH</text>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
