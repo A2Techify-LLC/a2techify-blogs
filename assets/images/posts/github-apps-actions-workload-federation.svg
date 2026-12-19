@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Apps can drop private keys in Actions</title>
+  <desc id="desc">A branded A2Techify social card showing a trusted workflow exchanging an OIDC identity for a short-lived token.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="82" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1110" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">GitHub Apps can drop</text>
+    <text x="0" y="211" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700">private keys in Actions</text>
+    <text x="0" y="281" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">OIDC workload federation replaces a stored secret</text>
+    <g transform="translate(0 350)">
+      <rect width="150" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="75" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">SECURITY</text>
+      <rect x="168" width="176" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="256" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">GITHUB ACTIONS</text>
+    </g>
+  </g>
+  <g transform="translate(805 135)">
+    <rect width="250" height="112" rx="18" fill="#0d2235" stroke="#4d8dff" stroke-width="3"/>
+    <path d="M40 36h170M40 58h112M40 80h145" stroke="#83a9c1" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+    <path d="M125 126v58" stroke="#39d6c8" stroke-width="5" stroke-dasharray="10 10"/>
+    <path d="m106 169 19 20 19-20" fill="none" stroke="#39d6c8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(52 206)">
+      <rect width="146" height="96" rx="48" fill="#12374a" stroke="#39d6c8" stroke-width="4"/>
+      <circle cx="48" cy="48" r="18" fill="none" stroke="#9ff4e9" stroke-width="6"/>
+      <path d="M66 48h48m-18 0v16m-14-16v11" stroke="#9ff4e9" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
