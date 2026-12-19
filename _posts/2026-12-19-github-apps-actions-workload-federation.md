@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GitHub Apps Can Drop Private Keys in Actions"
-date: 2026-12-19 07:30:00 -0600
+date: 2026-12-19 06:24:00 -0600
 categories: [security, engineering]
 tags: [github, security, ci]
 description: "GitHub Apps can now trust selected Actions workflows through OIDC instead of storing an app private key. Here is the migration path and the security boundary teams still need to protect."
