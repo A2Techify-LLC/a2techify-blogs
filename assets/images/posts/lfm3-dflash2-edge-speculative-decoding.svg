@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">DFlash2 makes small local models fast on very new hardware</title>
+  <desc id="desc">An A2Techify social card showing a branching draft tree being verified by a local target model.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d6c8"/><stop offset="1" stop-color="#4d8dff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="82" r="220" fill="#1f6feb" opacity=".12"/>
+  <circle cx="1110" cy="570" r="260" fill="#35d0ba" opacity=".08"/>
+  <g transform="translate(74 72)">
+    <rect width="88" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="52" fill="#80a9c1" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4">A2TECHIFY FIELD NOTES</text>
+    <text x="0" y="145" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="51" font-weight="700">DFlash2 makes small</text>
+    <text x="0" y="210" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="51" font-weight="700">local models fast</text>
+    <text x="0" y="276" fill="#9dc4d9" font-family="DejaVu Sans, sans-serif" font-size="27">Speculative decoding meets hardware reality</text>
+    <g transform="translate(0 350)">
+      <rect width="144" height="50" rx="25" fill="#12374a" stroke="#39d6c8" stroke-width="2"/>
+      <text x="72" y="33" text-anchor="middle" fill="#9ff4e9" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">LOCAL AI</text>
+      <rect x="162" width="190" height="50" rx="25" fill="#142d4b" stroke="#4d8dff" stroke-width="2"/>
+      <text x="257" y="33" text-anchor="middle" fill="#a9caff" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">QUANTIZATION</text>
+    </g>
+  </g>
+  <g transform="translate(815 128)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="120" cy="28" r="18" fill="#12374a" stroke="#39d6c8" stroke-width="4"/>
+    <path d="M120 48v45M120 93 60 145M120 93l60 52M60 145l-35 62M60 145l36 62M180 145l-36 62M180 145l35 62" stroke="#4d8dff" stroke-width="5"/>
+    <circle cx="25" cy="207" r="13" fill="#10283b" stroke="#80a9c1" stroke-width="4"/>
+    <circle cx="96" cy="207" r="13" fill="#10283b" stroke="#39d6c8" stroke-width="4"/>
+    <circle cx="144" cy="207" r="13" fill="#10283b" stroke="#39d6c8" stroke-width="4"/>
+    <circle cx="215" cy="207" r="13" fill="#10283b" stroke="#80a9c1" stroke-width="4"/>
+    <path d="M96 226v54M144 226v54" stroke="#39d6c8" stroke-width="5" stroke-dasharray="9 9"/>
+    <rect x="48" y="285" width="144" height="94" rx="18" fill="#0d2235" stroke="#39d6c8" stroke-width="4"/>
+    <path d="M78 317h84M78 339h54" stroke="#9ff4e9" stroke-width="7"/>
+  </g>
+  <text x="75" y="585" fill="#688da4" font-family="DejaVu Sans, sans-serif" font-size="21">Practical notes for builders and operators</text>
+</svg>
