@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GitHub Secret Scanning Now Covers Anthropic OAuth Credentials"
-date: 2026-12-26 22:52:00 -0600
+date: 2026-12-26 07:30:00 -0600
 categories: [security, engineering]
 tags: [github, security, devtools]
 description: "GitHub can now detect Anthropic OAuth access tokens, refresh tokens, and client secrets—and block them before a push when push protection is enabled. Here is the practical cleanup and prevention checklist."
